@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Productos</title>
+</head>
+<body>
+
+    <h1>CRUD de Productos</h1>
+
+    <!-- Formulario para agregar productos -->
+    <form id="productForm">
+        <input type="text" id="name" placeholder="Nombre del producto">
+        <input type="number" id="price" placeholder="Precio">
+        <button type="submit">Agregar</button>
+    </form>
+
+    <!-- Botón para sincronizar con la API -->
+    <button id="syncBtn">Sincronizar con API</button>
+
+    <!-- Mensajes dinámicos -->
+    <p id="message"></p>
+
+    <!-- Lista donde se renderizan los productos -->
+    <ul id="productList"></ul>
+
+    <!-- Enlace correcto al archivo JS -->
+    <script src="app.js"></script>
+</body>
+</html>
